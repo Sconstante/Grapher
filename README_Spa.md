@@ -1,4 +1,7 @@
 # Grapher
+
+> 👥 Proyecto en equipo de la Universidad del Norte, hecho con [salo368](https://github.com/salo368).
+
 Gráfos visuales y algoritmos DFS, BFS, Kruskal en Java
 
 Grapher es un proyecto que permite visualizar y recorrer grafos utilizando torres y cables para representar nodos y aristas. Este proyecto está desarrollado en Java con Java Swing y utiliza los algoritmos DFS (Búsqueda en profundidad) y BFS (Búsqueda en amplitud), así como el algoritmo de Kruskal para encontrar el camino más corto que conecta todos los nodos.
@@ -33,7 +36,7 @@ Aquí tienes algunas imágenes que ilustran la interfaz y los algoritmos en acci
 
 ## Cómo Utilizarlo
 
-1. Clona este repositorio: `git clone https://github.com/salo368/Grapher.git`
+1. Clona este repositorio: `git clone https://github.com/Sconstante/Grapher.git`
 2. Abre el proyecto en tu entorno de desarrollo de Java preferido.
 3. Compila y ejecuta el programa.
 4. Interactúa con la interfaz gráfica para agregar nodos y aristas, ejecutar algoritmos de recorrido y encontrar el camino más corto.

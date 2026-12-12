@@ -1,5 +1,7 @@
 # Grapher
-<a href="https://github.com/salo368/Grapher/blob/main/README_Spa.md">(Versión español)</a>
+<a href="README_Spa.md">(Versión español)</a>
+
+> 👥 Team project from Universidad del Norte, built with [salo368](https://github.com/salo368).
 
 Visual graphs and DFS, BFS, Kruskal algorithms in Java
 
@@ -35,7 +37,7 @@ Here are some visuals that illustrate the interface and algorithms in action:
 
 ## How to Use
 
-1. Clone this repository: `git clone https://github.com/salo368/Grapher.git`
+1. Clone this repository: `git clone https://github.com/Sconstante/Grapher.git`
 2. Open the project in your preferred Java development environment.
 3. Compile and run the program.
 4. Interact with the graphical interface to add nodes and edges, execute traversal algorithms, and find the shortest path.
